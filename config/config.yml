@@ -1,0 +1,38 @@
+# config/config.yml
+# ============================================================
+# Project Configuration — Retail Sales Databricks Pipeline
+# Modify paths and database names here; no need to edit notebooks
+# ============================================================
+
+project:
+  name: "retail-sales-databricks"
+  version: "1.0.0"
+  author: "Your Name"
+
+paths:
+  raw_data:      "/FileStore/tables/online_retail_II.csv"
+  bronze_delta:  "/delta/bronze/raw_online_retail"
+  silver_delta:  "/delta/silver/cleaned_retail"
+  gold_delta:    "/delta/gold"
+
+databases:
+  bronze: "bronze"
+  silver: "silver"
+  gold:   "gold"
+
+tables:
+  bronze_raw:       "raw_online_retail"
+  silver_clean:     "cleaned_retail"
+  gold_products:    "product_summary"
+  gold_customers:   "customer_rfm"
+  gold_monthly:     "monthly_trends"
+
+mlflow:
+  experiment_name:  "/Users/your_email/retail_sales_forecast"
+  model_name:       "retail_sales_forecast"
+
+powerbi:
+  # Get these from your Databricks cluster's JDBC/ODBC settings
+  server_hostname:  "your-workspace.azuredatabricks.net"
+  http_path:        "/sql/1.0/warehouses/your-warehouse-id"
+  port:             443

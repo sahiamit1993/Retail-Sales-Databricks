@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv/
+venv/
+
+# Large data files (upload to DBFS, not GitHub)
+*.csv
+*.xlsx
+*.parquet
+!data/sample_100rows.csv
+
+# Delta Lake local files (stays in Databricks)
+/delta/
+
+# MLflow local tracking (use Databricks MLflow)
+mlruns/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
