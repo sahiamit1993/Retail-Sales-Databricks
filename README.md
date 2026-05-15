@@ -4,7 +4,6 @@
 [![Databricks](https://img.shields.io/badge/Databricks-CE-FF3621.svg)](https://community.cloud.databricks.com)
 [![Delta Lake](https://img.shields.io/badge/Delta_Lake-3.0-00ADD8.svg)](https://delta.io)
 [![MLflow](https://img.shields.io/badge/MLflow-2.9-0194E2.svg)](https://mlflow.org)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ---
 
